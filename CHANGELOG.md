@@ -1,5 +1,13 @@
 # Catatan Perubahan
 
+## Full Chapter v1.0 — 30 November 2026
+
+Tersedia di [rilis Full Chapter v1.0](https://github.com/letsmorva/xteink-x4-quran-indonesia/releases/tag/full-chapter-v1.0).
+
+- Menggabungkan seluruh 114 surah ke dalam satu file `Al-Quran-chapter[FIN].xtc`.
+- Setiap surah menjadi chapter tersendiri sehingga dapat dipilih langsung dari menu chapter Xteink X4 Pro.
+- Dibagikan sebagai ZIP (55 MB; file `.xtc` hasil ekstrak 475 MB) beserta checksum SHA-256.
+
 ## Generator v4.1 — 23 Oktober 2026
 
 Source generator terbaru tersedia di [`generator-v4.1/`](generator-v4.1/).

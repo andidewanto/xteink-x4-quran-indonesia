@@ -11,6 +11,7 @@ Proyek ini dibuat karena masih sulit menemukan koleksi Al-Qur'an berformat `.xtc
 ## Pilih versi
 
 - **[Koleksi XTC v1.0](https://github.com/andidewanto/xteink-x4-quran-indonesia/releases/tag/v1.0)** — pilih ini bila ingin 114 file `.xtc` siap salin ke Xteink X4 Pro tanpa menjalankan generator.
+- **[Al-Qur'an Lengkap (Full Chapter) v1.0](https://github.com/letsmorva/xteink-x4-quran-indonesia/releases/tag/full-chapter-v1.0)** — pilih ini bila ingin seluruh 114 surah dalam **satu file `.xtc`** dengan navigasi chapter, sehingga surah dapat dipilih langsung dari perangkat.
 - **[Generator v4.1](generator-v4.1/)** — pilih ini bila ingin membuat file sendiri, memakai terjemahan lain, atau mengekspor ke Xteink, EPUB fixed-layout, dan Kindle reflowable.
 - **[Generator awal](generator/)** — source yang digunakan untuk menghasilkan koleksi XTC v1.0; dipertahankan untuk reproduksi dan referensi.
 
@@ -178,6 +179,7 @@ Terima kasih kepada **EQuran.id** atas API Al-Qur'an, **Kementerian Agama Republ
 ## Versi
 
 - **Koleksi v1.0** — 114 file XTC siap pakai.
+- **Full Chapter v1.0** — satu file XTC berisi 114 surah dengan navigasi chapter.
 - **Generator v4.1** — source terbaru dengan ekspor Xteink, EPUB, dan Kindle.
 
 Lihat [`CHANGELOG.md`](CHANGELOG.md) untuk riwayat dan panduan memilih versi. Aset siap pakai tersedia di halaman [Releases](https://github.com/andidewanto/xteink-x4-quran-indonesia/releases).
